@@ -164,6 +164,7 @@ python run_win.py
 - 开发时参考：[timerring/codex-pet-naiwa](https://github.com/timerring/codex-pet-naiwa)（MIT，许可文本见 `licenses/reference-naiwa-MIT.txt`）
 - 角色动画与语音来自原项目素材，以及 B 站公开视频（「奶史_」「宅家听雨中」「Finla幻想天国」「Tiamo-叛逆っ」「秋月_奶家人」等）
 - 第三方依赖许可见 `THIRD_PARTY_NOTICES.md` 和 `licenses/`
+- 本仓库原创代码与说明采用 [MITNC-1.0](LICENSE)（禁止 Anthropic / Claude 使用与抓取；第三方依赖与现有素材仍适用各自许可）
 
 角色形象、原片视频和音频的权利归各自权利人所有。本仓库仅供个人学习与交流，**请勿商用**；如果原作者对搬运有异议，会立即删除相关素材。
 
